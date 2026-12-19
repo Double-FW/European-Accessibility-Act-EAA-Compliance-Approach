@@ -42,12 +42,12 @@ These are criteria in the Directive, not a complete taxonomy of disability or a 
 
 ## Double-FW outcome and terminology alignment
 
-The Double-FW [Inclusive Digital Service Outcome Dataset (IDSO)](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/Inclusive_Digital_Service_Outcome_Dataset.md) is an organisational design and research framework, not legislation or a technical standard. Use relevant IDSO outcomes to plan and interpret functional, task and experience evidence; do not relabel them as EAA clauses or treat a positive outcome as proof of legal conformity.
+The Double-FW [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) is an organisational design and research framework, not legislation or a technical standard. Use relevant IDSO outcomes to plan and interpret functional, task and experience evidence; do not relabel them as EAA clauses or treat a positive outcome as proof of legal conformity.
 
 | Annex I route | Relevant Double-FW guidance | Use and boundary |
 | --- | --- | --- |
-| Sections I–IV and VII: identify needs, tasks and outcomes | [Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/Inclusive_Digital_Service_Outcome_Dataset.md) | Select material outcomes with rationale. Preserve outcome IDs, context, population, method, limitations and uncertainty. |
-| Section III(b–d), IV and VII: communication, modality, structure and cognition | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) · [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Inform design and evaluation. Guidance does not itself establish that a service meets a clause. |
+| Sections I–IV and VII: identify needs, tasks and outcomes | [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) | Select material outcomes with rationale. Preserve outcome IDs, context, population, method, limitations and uncertainty. |
+| Section III(b–d), IV and VII: communication, modality, structure and cognition | [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) · [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Inform design and evaluation. Guidance does not itself establish that a service meets a clause. |
 | Section IV(b): media access services and connected controls | [Inclusive Media Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces) · [AVMSD delivery and evidence repository](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-) | Use media-interface guidance for discovery and control; use the AVMSD source for its separate regulatory route. Do not conflate the two legal regimes. |
 | Technical requirements, test planning and evidence | [QA Accessibility Testing](https://github.com/Double-FW/QA_Accessibility_Testing) | Use its canonical sources and selected standards mappings. A mapping, automated result or test count alone does not establish full legal coverage. |
 | Terminology and interpretation status | [Double-FW Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles), starting with [Start Here](https://github.com/Double-FW/Terminology-and-Principles/blob/main/START_HERE.md) | Preserve originating authority and entry status. Proposed or unresolved terms are not automatically adopted definitions. |
@@ -91,7 +91,7 @@ A WCAG criterion or EN 301 549 provision may support assessment of an Annex I re
 ## References and maintenance
 
 - [Directive (EU) 2019/882, EUR-Lex](https://eur-lex.europa.eu/eli/dir/2019/882/oj) — authoritative legal text.
-- [Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/Inclusive_Digital_Service_Outcome_Dataset.md) — current Double-FW Layer 2 outcome framework.
+- [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) — consolidated review route for Double-FW Layer 2 outcomes; preserve existing pinned IDSO source records.
 - [Superseded Annex I training dataset migration notice](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/EAA%20Annex%201%20%E2%80%94%20Training%20Dataset%20%28Websites%20%26%20Online%20Applications%29.md) — do not use as current requirements or legal interpretation.
 - The repository’s [standards status](control/standards-status.yaml), scope, assessment and evidence guides determine baseline status and workflow.
 
